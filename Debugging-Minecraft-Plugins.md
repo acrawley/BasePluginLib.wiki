@@ -20,7 +20,9 @@ All of my plugins are set up to be easily debuggable from IntelliJ.  Each provid
         - Set "Command line" to `install -P dev -D spigot.plugindir="/path/to/plugin/dir"`
         - Click OK
       - Repeat for any other of my plugins you may be building
-- Click OK   
+- Click OK
+
+[[images/intellij-settings.png]]
 
 Note that actually debugging (stopping at breakpoints, stepping, etc) can be difficult, as the client and server both contain timeouts that will cause a disconnection if much time is spent stopped in a debugger.  This can be avoided by patching the client and server to remove the timeouts.  Instructions are provided for the official Windows client and Spigot server.
 
@@ -89,3 +91,5 @@ Note that actually debugging (stopping at breakpoints, stepping, etc) can be dif
   - Click "Save Profile"
 - Select the new profile
 - Click "Play"
+
+[[images/client-settings.png]]
