@@ -47,7 +47,8 @@ Note that actually debugging (stopping at breakpoints, stepping, etc) can be dif
                      ServerConnection.this.h.add(networkmanager);
 
 ```
-- Re-run `buildtools.jar` with the `--dont-update` option, e.g. `java -jar BuildTools.jar --dev --dont-update`
+- `cd Spigot`
+- Rebuild just the server: `../apache-maven-3.2.5/bin/mvn compile`
 - Copy the new Spigot JAR from the buildtools folder to your server folder
 
 ##Patching the client
