@@ -48,8 +48,8 @@ Note that actually debugging (stopping at breakpoints, stepping, etc) can be dif
 
 ```
 - `cd Spigot`
-- Rebuild just the server: `../apache-maven-3.2.5/bin/mvn compile`
-- Copy the new Spigot JAR from the buildtools folder to your server folder
+- Rebuild just the server: `../apache-maven-3.2.5/bin/mvn package`
+- Copy the new Spigot JAR from the `Spigot-Server/target` folder to your server folder
 
 ##Patching the client
 
