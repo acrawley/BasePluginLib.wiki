@@ -1,8 +1,8 @@
-#Debugging Minecraft Plugins
+# Debugging Minecraft Plugins
 
 All of my plugins are set up to be easily debuggable from IntelliJ.  Each provides a Maven profile called `dev` that deploys a copy of the plugin JAR to the server's plugins folder (specified by the `spigot.plugindir` variable).
 
-##Setting up IntelliJ
+## Setting up IntelliJ
 
 - Run -> Edit Configurations
 - Click "Add new configuration" (green plus)
@@ -26,7 +26,7 @@ All of my plugins are set up to be easily debuggable from IntelliJ.  Each provid
 
 Note that actually debugging (stopping at breakpoints, stepping, etc) can be difficult, as the client and server both contain timeouts that will cause a disconnection if much time is spent stopped in a debugger.  This can be avoided by patching the client and server to remove the timeouts.  Instructions are provided for the official Windows client and Spigot server.
 
-##Patching the server
+## Patching the server
 
 - Follow Spigot instructions to get set up to build (download BuildTools.jar, etc)
 - Run a build once to get all the sources synced
@@ -51,9 +51,10 @@ Note that actually debugging (stopping at breakpoints, stepping, etc) can be dif
 - Rebuild just the server: `../apache-maven-3.2.5/bin/mvn package`
 - Copy the new Spigot JAR from the `Spigot-Server/target` folder to your server folder
 
-##Patching the client
+## Patching the client
 
 - Download the appropriate version of MCP from http://www.modcoderpack.com/website/releases
+  - NOTE: If no version of MCP is available for the version of Minecraft you want to debug, try [these instructions]( https://gist.github.com/Pokechu22/97bf5bd528eeadef09dcbae8a15b009f)
 - Unpack somewhere on your local box
 - Make sure you have the exact version of Minecraft installed that MCP expects - if MCP requires 1.10, having 1.10.2 installed won't work
 - Run MCP's `decompile.bat` and wait a few minutes while it does its work
