@@ -17,7 +17,7 @@ All of my plugins are set up to be easily debuggable from IntelliJ.  Each provid
       - Choose "Run Maven Goal"
       - In the "Select Maven Goal" dialog:
         - Click the "Select Maven Project" button (folder) and choose a project
-        - Set "Command line" to `install -P dev -D spigot.plugindir="/path/to/plugin/dir"`
+        - Set "Command line" to `-o install -P dev -D spigot.plugindir="/path/to/plugin/dir"`
         - Click OK
       - Repeat for any other of my plugins you may be building
 - Click OK
